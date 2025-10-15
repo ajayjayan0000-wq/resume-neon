@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajay Jayan - Neon Resume</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="neon-box">
+            <h1 class="neon-text name">AJAY JAYAN</h1>
+            <p class="contact-info">
+                Kollam, Kerala &nbsp;|&nbsp; +91 7561013626 &nbsp;|&nbsp; ajayjayan0000@gmail.com
+            </p>
+        </header>
+
+        <section class="section-container">
+            <h2 class="neon-text section-title">SUMMARY</h2>
+            <div class="content">
+                <p>
+                    Marketing and Business Management professional with expertise in Marketing, Operations, and Client Relations. Skilled in crafting and executing business strategies, optimizing processes, and driving growth in dynamic environments. Proven ability to lead teams, improve efficiencies, and align objectives with market trends to enhance overall performance.
+                </p>
+            </div>
+        </section>
+
+        <section class="section-container">
+            <h2 class="neon-text section-title">EXPERIENCE</h2>
+
+            <div class="job-entry neon-box">
+                <div class="job-header">
+                    <span class="job-title neon-text">Marketing & Client Relation Manager</span>
+                    <span class="job-date">01/2024 to 6/2025</span>
+                </div>
+                <p class="company">Amphin Inc. - London</p>
+                <ul>
+                    <li>Organized and Promoted high-impact client conference, events and workshops to establish brand foundation and access to new business vendors</li>
+                    <li>Controlled the team of Digital Marketing experts</li>
+                    <li>Built and nurtured strong relationship with the clients resulted in an uprise in client retention rate</li>
+                    <li>Collabrated with operations and product team to exceed the target</li>
+                    <li>Conducted market research and competitor analysis to identify opportunities and decided marketing strategies</li>
+                </ul>
+            </div>
+            
+            <div class="job-entry neon-box">
+                <div class="job-header">
+                    <span class="job-title neon-text">Stock Supervisor</span>
+                    <span class="job-date">09/2022 to 12/2022</span>
+                </div>
+                <p class="company">Core Bar, Stonegate Group - London</p>
+                <ul>
+                    <li>Managed stock levels across multiple warehouses, optimising inventory to meet demand and reduce overstock.</li>
+                    <li>Collaborated with sales and marketing teams to support promotional activities, ensuring availability of key products.</li>
+                    <li>Supervised team of stock assistants, delegating tasks and monitoring performance to maintain efficient operations.</li>
+                    <li>Managed disposal of obsolete or damaged stock, ensuring environmentally responsible methods were used.</li>
+                    <li>Addressed stock-related queries from customers and staff, offering informed advice and solutions.</li>
+                </ul>
+            </div>
+            
+            <div class="job-entry neon-box">
+                <div class="job-header">
+                    <span class="job-title neon-text">Marketing Assistant</span>
+                    <span class="job-date">09/2022 to 12/2022</span>
+                </div>
+                <p class="company">Wahaca Ltd - London</p>
+                <ul>
+                    <li>Monitored competitor activity, offering strategic recommendations to maintain competitive advantage.</li>
+                    <li>Assisted in developing marketing campaigns, contributing to increased brand awareness and customer engagement.</li>
+                    <li>Managed email marketing campaigns, including newsletter design and distribution to engage subscribers.</li>
+                    <li>Managed social media platforms, creating engaging content to foster community interaction and support.</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <section class="section-container">
+            <h2 class="neon-text section-title">SKILLS</h2>
+            <div class="skills-grid neon-box">
+                <span>Payroll</span>
+                <span>Employee performance reviews</span>
+                <span>Customer relationship</span>
+                <span>Performance evaluation</span>
+                <span>Report-writing</span>
+                <span>Great Communication skills</span>
+                <span>Microsoft Excel</span>
+                <span>Event planning and & Promotion</span>
+                <span>Market Relation and Competitor analysis</span>
+            </div>
+        </section>
+
+        <section class="section-container">
+            <h2 class="neon-text section-title">EDUCATION</h2>
+            <div class="education-entry neon-box">
+                <div class="edu-header">
+                    <span class="degree neon-text">Master Of Business Administration, International Marketing</span>
+                    <span class="edu-date">09/2023</span>
+                </div>
+                <p class="institution">Coventry University London</p>
+            </div>
+            <div class="education-entry neon-box">
+                <div class="edu-header">
+                    <span class="degree neon-text">Bachelor Of Arts, English Language and Literature</span>
+                    <span class="edu-date">05/2022</span>
+                </div>
+                <p class="institution">Kerala University Kerala, India</p>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
